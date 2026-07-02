@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="back-link" href="index.html">返回首页</a>
+        <h1 class="game-title">2048</h1>
+      </header>
+
+      <section class="game-layout">
+        <div class="play-area">
+          <div class="board-2048" id="board" aria-label="2048 游戏棋盘"></div>
+        </div>
+
+        <aside class="side-panel">
+          <div class="stats">
+            <div class="stat">
+              <span>当前分数</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+              <span>最高分</span>
+              <strong id="bestScore">0</strong>
+            </div>
+          </div>
+          <button class="primary-button" id="restartButton" type="button">重新开始</button>
+          <p class="message" id="message">按方向键或 WASD 移动方块。</p>
+          <ul class="rules">
+            <li>每次移动后，会随机生成一个 2 或 4。</li>
+            <li>同一行或列中相同数字会合并一次。</li>
+            <li>合成 2048 即获胜，棋盘无路可走则失败。</li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+    <script src="game2048.js"></script>
+  </body>
+</html>

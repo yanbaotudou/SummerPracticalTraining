@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪食蛇</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="back-link" href="index.html">返回首页</a>
+        <h1 class="game-title">贪食蛇</h1>
+      </header>
+
+      <section class="game-layout">
+        <div class="play-area">
+          <canvas id="snakeCanvas" width="520" height="520" aria-label="贪食蛇游戏画布"></canvas>
+        </div>
+
+        <aside class="side-panel">
+          <div class="stats">
+            <div class="stat">
+              <span>当前分数</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+              <span>最高分</span>
+              <strong id="bestScore">0</strong>
+            </div>
+          </div>
+          <button class="primary-button" id="startButton" type="button">开始 / 重新开始</button>
+          <button class="secondary-button" id="pauseButton" type="button">暂停 / 继续</button>
+          <p class="message" id="message">按方向键或 WASD 控制移动。</p>
+          <ul class="rules">
+            <li>吃到绿色食物后身体增长，分数加 10。</li>
+            <li>撞到墙壁或自己的身体，游戏结束。</li>
+            <li>方向不能瞬间反向，避免蛇头直接撞身体。</li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+    <script src="snake.js"></script>
+  </body>
+</html>
